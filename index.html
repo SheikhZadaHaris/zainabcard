@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Happy Birthday Miss Zainab 🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Nunito:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+<style>
+:root {
+  --pink:     #ff6b9d;
+  --hot:      #e91e8c;
+  --coral:    #ff8c69;
+  --gold:     #ffd700;
+  --dark:     #120818;
+  --glow:     rgba(255,107,157,0.4);
+}
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'Nunito',sans-serif;
+  background:var(--dark);
+  overflow-x:hidden;
+  min-height:100vh;
+}
+
+/* ── BG ── */
+.bg{
+  position:fixed;inset:0;z-index:0;
+  background:
+    radial-gradient(ellipse 80% 60% at 15% 5%,  #3d0a2e 0%,transparent 55%),
+    radial-gradient(ellipse 60% 70% at 85% 95%,  #1a0535 0%,transparent 55%),
+    radial-gradient(ellipse 100% 100% at 50% 50%,#0d0020 0%,#140a18 100%);
+}
+.stars{position:fixed;inset:0;z-index:0;overflow:hidden;}
+.star{
+  position:absolute;border-radius:50%;background:#fff;
+  animation:twinkle var(--d,3s) ease-in-out infinite var(--dl,0s);
+}
+@keyframes twinkle{0%,100%{opacity:.12;transform:scale(1);}50%{opacity:1;transform:scale(1.5);}}
+
+.ptcls{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+.ptcl{
+  position:absolute;bottom:-40px;opacity:0;
+  animation:rise linear infinite;
+}
+@keyframes rise{
+  0%  {opacity:0;transform:translateY(0) rotate(0deg) scale(.5);}
+  12% {opacity:.85;}
+  88% {opacity:.5;}
+  100%{opacity:0;transform:translateY(-108vh) rotate(360deg) scale(1.3);}
+}
+
+/* ── PAGE ── */
+.page{position:relative;z-index:1;padding-bottom:90px;}
+
+/* ── HERO ── */
+.hero{
+  min-height:100svh;
+  display:flex;flex-direction:column;
+  align-items:center;justify-content:center;
+  padding:48px 22px 64px;
+  text-align:center;position:relative;
+}
+.hero::before{
+  content:'';position:absolute;
+  top:-100px;left:50%;transform:translateX(-50%);
+  width:360px;height:360px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,107,157,.3) 0%,transparent 70%);
+  filter:blur(35px);pointer-events:none;
+}
+
+.badge{
+  display:inline-flex;align-items:center;gap:6px;
+  background:linear-gradient(90deg,rgba(255,107,157,.18),rgba(255,140,105,.15));
+  border:1px solid rgba(255,107,157,.5);
+  color:#ffb3cc;font-size:.7rem;font-weight:700;
+  letter-spacing:2.5px;text-transform:uppercase;
+  padding:7px 20px;border-radius:50px;
+  margin-bottom:30px;backdrop-filter:blur(10px);
+  animation:fadeD .9s ease both;
+}
+
+/* avatar */
+.av-wrap{
+  position:relative;width:150px;height:150px;
+  margin:0 auto 30px;
+  animation:fadeD .9s .1s ease both;
+}
+.av-ring{
+  position:absolute;inset:-6px;border-radius:50%;
+  background:conic-gradient(var(--pink),var(--coral),var(--gold),#c084fc,var(--pink));
+  animation:spin 5s linear infinite;filter:blur(1.5px);
+}
+@keyframes spin{to{transform:rotate(360deg);}}
+.av-inner{
+  position:relative;width:100%;height:100%;
+  border-radius:50%;
+  background:linear-gradient(135deg,#2d0a22,#1a0535);
+  border:4px solid var(--dark);
+  display:flex;align-items:center;justify-content:center;
+  font-size:5rem;z-index:1;
+  animation:float 4s ease-in-out infinite;
+}
+@keyframes float{0%,100%{transform:translateY(0);}50%{transform:translateY(-10px);}}
+.crown{
+  position:absolute;top:-24px;left:50%;transform:translateX(-50%);
+  font-size:1.9rem;z-index:2;
+  animation:crownB 2s ease-in-out infinite;
+}
+@keyframes crownB{
+  0%,100%{transform:translateX(-50%) translateY(0) rotate(-5deg);}
+  50%    {transform:translateX(-50%) translateY(-7px) rotate(5deg);}
+}
+
+/* hero text */
+.eyebrow{
+  font-family:'Great Vibes',cursive;
+  font-size:clamp(1.4rem,5vw,2.1rem);
+  color:var(--gold);margin-bottom:2px;
+  animation:fadeD .9s .2s ease both;
+  text-shadow:0 0 28px rgba(255,215,0,.65);
+}
+.htitle{
+  font-family:'Playfair Display',serif;font-weight:900;
+  font-size:clamp(3.2rem,12vw,6.5rem);line-height:1;
+  background:linear-gradient(135deg,#ff6b9d 0%,#ffb347 45%,#ff6b9d 100%);
+  background-size:200% auto;
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;
+  animation:fadeD .9s .3s ease both,shimmer 3s linear infinite;
+  margin-bottom:4px;
+}
+@keyframes shimmer{to{background-position:200% center;}}
+.hname{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(1.8rem,7vw,3.4rem);
+  font-weight:700;font-style:italic;
+  color:#fff;margin-bottom:18px;
+  animation:fadeD .9s .4s ease both;
+  text-shadow:0 0 40px rgba(255,107,157,.4);
+}
+.hdesc{
+  font-size:clamp(.88rem,3.2vw,1rem);
+  color:rgba(255,200,220,.82);max-width:310px;
+  line-height:1.8;margin:0 auto 38px;
+  animation:fadeD .9s .5s ease both;
+}
+
+/* scroll */
+.scroll{
+  display:flex;flex-direction:column;align-items:center;gap:7px;
+  color:rgba(255,180,210,.45);font-size:.7rem;letter-spacing:2px;text-transform:uppercase;
+  animation:fadeD .9s .9s ease both;cursor:pointer;
+}
+.sarr{
+  width:20px;height:20px;
+  border-right:2px solid rgba(255,107,157,.5);
+  border-bottom:2px solid rgba(255,107,157,.5);
+  transform:rotate(45deg);
+  animation:arrB 1.5s ease-in-out infinite;
+}
+@keyframes arrB{0%,100%{transform:rotate(45deg) translateY(0);}50%{transform:rotate(45deg) translateY(5px);}}
+
+@keyframes fadeD{from{opacity:0;transform:translateY(-22px);}to{opacity:1;transform:translateY(0);}}
+
+/* ── SECTIONS ── */
+.sec{padding:18px 16px;max-width:480px;margin:0 auto;}
+
+.sec-label{
+  display:flex;align-items:center;gap:10px;margin-bottom:20px;
+}
+.sec-label::before,.sec-label::after{
+  content:'';flex:1;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,107,157,.4),transparent);
+}
+.sec-label span{
+  font-family:'Great Vibes',cursive;font-size:1.65rem;
+  color:var(--pink);white-space:nowrap;
+  text-shadow:0 0 20px var(--glow);
+}
+
+/* ── PILLS ── */
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;}
+.pill{
+  background:linear-gradient(135deg,rgba(255,107,157,.13),rgba(255,140,105,.09));
+  border:1px solid rgba(255,107,157,.32);
+  color:#ffb3cc;font-size:.78rem;font-weight:600;
+  padding:8px 15px;border-radius:50px;
+  backdrop-filter:blur(8px);
+  transition:all .25s ease;cursor:default;
+  -webkit-tap-highlight-color:transparent;
+}
+.pill:active{
+  background:linear-gradient(135deg,rgba(255,107,157,.4),rgba(255,140,105,.3));
+  transform:scale(1.07);box-shadow:0 4px 20px var(--glow);
+}
+
+/* ── SPECIAL CARD (friend) ── */
+.fcard{
+  background:linear-gradient(135deg,rgba(255,107,157,.11),rgba(255,140,105,.07));
+  border:1px solid rgba(255,107,157,.32);
+  border-radius:24px;padding:28px 22px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.fcard::after{
+  content:'💫';position:absolute;
+  font-size:7rem;right:-16px;bottom:-16px;opacity:.06;pointer-events:none;
+}
+.fcard-quote{
+  font-family:'Great Vibes',cursive;font-size:2rem;
+  color:var(--gold);margin-bottom:14px;
+  text-shadow:0 0 20px rgba(255,215,0,.4);
+}
+.fcard-text{
+  font-size:.88rem;color:rgba(255,200,220,.82);line-height:1.9;
+}
+
+/* ── MSG CARDS ── */
+.cards{display:flex;flex-direction:column;gap:14px;}
+
+.mc{
+  background:rgba(255,255,255,.045);
+  border:1px solid rgba(255,107,157,.18);
+  border-radius:20px;padding:22px 20px;
+  backdrop-filter:blur(12px);position:relative;overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+}
+.mc::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(255,107,157,.055) 0%,transparent 50%);
+  pointer-events:none;
+}
+.mc:hover{transform:translateY(-5px);box-shadow:0 16px 40px rgba(255,107,157,.18);}
+.mc.pk{border-left:3px solid var(--pink);}
+.mc.gd{border-left:3px solid var(--gold);}
+.mc.co{border-left:3px solid var(--coral);}
+
+.mc-icon{font-size:1.9rem;margin-bottom:10px;display:block;}
+.mc-title{
+  font-family:'Playfair Display',serif;font-style:italic;
+  font-size:1.02rem;color:#ffb3cc;margin-bottom:9px;
+}
+.mc-text{font-size:.87rem;color:rgba(255,200,220,.8);line-height:1.82;}
+.mc-text strong{color:#ff6b9d;font-weight:700;}
+
+/* ── CAKE ── */
+.cake-sec{text-align:center;padding:28px 16px 8px;}
+.cake{
+  display:inline-block;font-size:5.8rem;
+  filter:drop-shadow(0 0 22px rgba(255,215,0,.5));
+  animation:cakePop 3s ease-in-out infinite;
+}
+@keyframes cakePop{0%,100%{transform:scale(1) rotate(-2deg);}50%{transform:scale(1.1) rotate(2deg);}}
+.candles{
+  font-size:2rem;letter-spacing:8px;margin-top:10px;
+  filter:drop-shadow(0 0 8px rgba(255,215,0,.7));
+  animation:glow 2s ease-in-out infinite alternate;
+}
+@keyframes glow{from{filter:drop-shadow(0 0 4px rgba(255,215,0,.4));}to{filter:drop-shadow(0 0 16px rgba(255,215,0,1));}}
+.wish-hint{
+  font-family:'Great Vibes',cursive;font-size:1.85rem;
+  color:rgba(255,200,210,.65);margin-top:8px;
+}
+
+/* ── POEM ── */
+.poem{
+  background:linear-gradient(160deg,rgba(50,0,35,.85),rgba(25,0,55,.85));
+  border:1px solid rgba(255,107,157,.22);
+  border-radius:24px;padding:32px 22px;text-align:center;
+  position:relative;overflow:hidden;
+}
+.poem::before{
+  content:'"';position:absolute;top:-8px;left:10px;
+  font-family:'Playfair Display',serif;font-size:9rem;
+  color:rgba(255,107,157,.1);line-height:1;pointer-events:none;
+}
+.poem-title{
+  font-family:'Great Vibes',cursive;font-size:2.1rem;
+  color:var(--gold);margin-bottom:22px;
+  text-shadow:0 0 22px rgba(255,215,0,.45);
+}
+.pl{
+  font-family:'Playfair Display',serif;font-style:italic;
+  font-size:.9rem;color:rgba(255,200,220,.84);line-height:2.1;display:block;
+}
+.pb{margin:10px 0;}
+
+/* ── CTA ── */
+.cta-wrap{text-align:center;padding:30px 20px 8px;}
+.cta{
+  display:inline-flex;align-items:center;gap:10px;
+  background:linear-gradient(135deg,var(--hot),var(--coral));
+  color:#fff;border:none;border-radius:50px;
+  padding:18px 40px;font-family:'Nunito',sans-serif;
+  font-size:1rem;font-weight:700;cursor:pointer;
+  box-shadow:0 8px 32px rgba(233,30,140,.45);
+  transition:transform .2s,box-shadow .2s;
+  -webkit-tap-highlight-color:transparent;
+  position:relative;overflow:hidden;
+}
+.cta::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(255,255,255,.2),transparent);
+  border-radius:inherit;
+}
+.cta:active{transform:scale(.93);box-shadow:0 4px 16px rgba(233,30,140,.3);}
+
+/* ── FOOTER ── */
+.foot{
+  margin:40px 16px 0;max-width:480px;
+  margin-left:auto;margin-right:auto;
+  text-align:center;padding:30px 22px;
+  background:rgba(255,255,255,.025);
+  border:1px solid rgba(255,107,157,.14);border-radius:26px;
+}
+.foot-quote{
+  font-family:'Great Vibes',cursive;font-size:2rem;
+  color:var(--gold);margin-bottom:12px;
+  text-shadow:0 0 22px rgba(255,215,0,.35);
+}
+.foot-text{
+  font-size:.84rem;color:rgba(255,180,210,.7);
+  line-height:1.95;margin-bottom:18px;
+}
+.foot-sign{
+  font-family:'Great Vibes',cursive;font-size:2.4rem;
+  color:var(--pink);text-shadow:0 0 22px var(--glow);
+  display:block;margin-bottom:4px;
+}
+.foot-name{
+  font-size:.78rem;letter-spacing:2px;text-transform:uppercase;
+  color:rgba(255,180,210,.45);font-weight:600;
+}
+
+/* ── TOAST ── */
+.toast{
+  position:fixed;bottom:26px;left:50%;
+  transform:translateX(-50%) translateY(80px);
+  background:linear-gradient(135deg,var(--hot),var(--coral));
+  color:#fff;padding:14px 28px;border-radius:50px;
+  font-size:.88rem;font-weight:700;
+  box-shadow:0 10px 40px rgba(233,30,140,.5);
+  z-index:9999;white-space:nowrap;
+  transition:transform .4s cubic-bezier(.34,1.56,.64,1),opacity .4s;
+  opacity:0;pointer-events:none;
+}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1;}
+
+/* ── CONFETTI ── */
+.conf{
+  position:fixed;pointer-events:none;z-index:9998;
+  border-radius:2px;animation:cfFall 1.6s ease-out forwards;
+}
+@keyframes cfFall{0%{opacity:1;}100%{opacity:0;transform:var(--tf);}}
+
+/* ── REVEAL ── */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .7s ease,transform .7s ease;}
+.reveal.vis{opacity:1;transform:translateY(0);}
+.reveal:nth-child(2){transition-delay:.1s;}
+.reveal:nth-child(3){transition-delay:.2s;}
+.reveal:nth-child(4){transition-delay:.3s;}
+.reveal:nth-child(5){transition-delay:.4s;}
+
+/* ── DESKTOP ── */
+@media(min-width:600px){
+  .sec{max-width:640px;padding:24px;}
+  .foot{max-width:640px;}
+  .hdesc{max-width:420px;}
+}
+@media(min-width:900px){
+  .sec{max-width:720px;}
+  .foot{max-width:720px;}
+  .cards{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  .mc.full{grid-column:1/-1;}
+}
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+<div class="stars" id="stars"></div>
+<div class="ptcls" id="ptcls"></div>
+<div class="toast" id="toast">🎉 Wishes sent with all my love, Miss Zainab! 💖</div>
+
+<div class="page">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="badge">✨ &nbsp; A Message From the Heart &nbsp; ✨</div>
+
+    <div class="av-wrap">
+      <div class="av-ring"></div>
+      <div class="av-inner">👩‍🏫</div>
+      <div class="crown">👑</div>
+    </div>
+
+    <p class="eyebrow">Wishing the most wonderful</p>
+    <h1 class="htitle">Happy<br>Birthday</h1>
+    <h2 class="hname">Miss Zainab 🌸</h2>
+    <p class="hdesc">
+      You are not just my teacher — you are my friend, my inspiration, and one of the most beautiful souls I have ever met. Today is your day, and you deserve every single bit of it. 💖
+    </p>
+
+    <div class="scroll" onclick="document.querySelector('.sec').scrollIntoView({behavior:'smooth'})">
+      <span>scroll for wishes</span>
+      <div class="sarr"></div>
+    </div>
+  </section>
+
+  <!-- PILLS -->
+  <div class="sec reveal">
+    <div class="sec-label"><span>Miss Zainab is...</span></div>
+    <div class="pills">
+      <span class="pill">👑 Most Beautiful</span>
+      <span class="pill">✨ Young & Radiant</span>
+      <span class="pill">📚 Best Teacher Ever</span>
+      <span class="pill">💖 Warm & Caring</span>
+      <span class="pill">🌟 My Inspiration</span>
+      <span class="pill">🦋 Full of Grace</span>
+      <span class="pill">🤝 A True Friend</span>
+      <span class="pill">🌺 Kind-Hearted</span>
+      <span class="pill">🎓 My Guiding Light</span>
+      <span class="pill">💫 Simply Amazing</span>
+    </div>
+  </div>
+
+  <!-- FRIEND CARD -->
+  <div class="sec reveal" style="padding-top:0">
+    <div class="fcard">
+      <div class="fcard-quote">More Than Just a Teacher</div>
+      <p class="fcard-text">
+        Miss Zainab, you never made me feel like just a student. You always talked to me like a real friend — with kindness, with patience, and with so much warmth. Having a teacher like you is something I will be grateful for my entire life. You changed the way I see school, and honestly, the way I see the world. 💛
+      </p>
+    </div>
+  </div>
+
+  <!-- MESSAGES -->
+  <div class="sec reveal" style="padding-top:0">
+    <div class="sec-label"><span>My Wishes for You</span></div>
+    <div class="cards">
+
+      <div class="mc pk full reveal">
+        <span class="mc-icon">🌸</span>
+        <div class="mc-title">Dear Miss Zainab, You Mean So Much to Me</div>
+        <p class="mc-text">
+          I sat in your class and I realised very quickly that you were different from every other teacher I ever had. You never made learning feel like a burden. You made it feel like a conversation between friends. You gave me confidence I did not know I had, and you believed in me even when I did not believe in myself. <strong>Thank you for everything, Miss Zainab — Happy Birthday! 🎂</strong>
+        </p>
+      </div>
+
+      <div class="mc gd reveal">
+        <span class="mc-icon">💛</span>
+        <div class="mc-title">You Treated Me Like a Friend</div>
+        <p class="mc-text">
+          Most teachers keep a distance. But you sat with us, laughed with us, and listened to us like we genuinely mattered. That feeling of being truly heard by my teacher — that was your gift to me.
+        </p>
+      </div>
+
+      <div class="mc co reveal">
+        <span class="mc-icon">🌺</span>
+        <div class="mc-title">The Most Beautiful Teacher</div>
+        <p class="mc-text">
+          Miss Zainab, you are without doubt the most beautiful teacher in our school — but what makes you truly breathtaking is the beauty of your heart. Your smile, your warmth, your grace — all of it is unforgettable.
+        </p>
+      </div>
+
+      <div class="mc pk reveal">
+        <span class="mc-icon">⚡</span>
+        <div class="mc-title">Your Energy is Everything</div>
+        <p class="mc-text">
+          You walk in and the whole room lights up. You are young, vibrant, full of life — and that energy made every single class something I actually looked forward to. That is rare, Miss Zainab, and that is you.
+        </p>
+      </div>
+
+      <div class="mc gd reveal">
+        <span class="mc-icon">🎓</span>
+        <div class="mc-title">You Changed My Perspective</div>
+        <p class="mc-text">
+          Before you, school was just school. With you, it became something I cared about. You showed me that learning is not about marks — it is about growing, thinking, and becoming a better person every day.
+        </p>
+      </div>
+
+      <div class="mc co full reveal">
+        <span class="mc-icon">🤲</span>
+        <div class="mc-title">My Birthday Prayer for You, Miss Zainab</div>
+        <p class="mc-text">
+          From the bottom of my heart — I pray that Allah blesses you with the most beautiful life. May every dream you carry come true. May you always be surrounded by people who love you and appreciate you the way you deserve. May today bring you so much happiness, so much laughter, and so much joy. <strong>You are one in a million, Miss Zainab — Happy Birthday! 🌸💖🎂</strong>
+        </p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CAKE -->
+  <div class="cake-sec reveal">
+    <div class="cake">🎂</div>
+    <div class="candles">🕯️🕯️🕯️🕯️🕯️</div>
+    <div class="wish-hint">Make a Wish, Miss Zainab!</div>
+  </div>
+
+  <!-- POEM -->
+  <div class="sec reveal" style="padding-top:10px">
+    <div class="sec-label"><span>A Poem Just for You</span></div>
+    <div class="poem">
+      <div class="poem-title">🌹 For Miss Zainab 🌹</div>
+
+      <span class="pl">You walked in and changed what school could be,</span>
+      <span class="pl">You spoke to me like I was worth listening to — and set me free,</span>
+      <span class="pl">Not just a teacher, but a friend so true,</span>
+      <span class="pl">There is no one in this world quite like you.</span>
+      <div class="pb"></div>
+      <span class="pl">Your beauty shines in everything you do,</span>
+      <span class="pl">In every kind word, in every smile brand new,</span>
+      <span class="pl">Young, radiant, warm — a soul of gold,</span>
+      <span class="pl">A story only heaven could have told.</span>
+      <div class="pb"></div>
+      <span class="pl" style="color:var(--gold);font-weight:600;">Happy Birthday, Miss Zainab — from Haris, with all his heart. 🌸✨</span>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="cta-wrap reveal">
+    <button class="cta" id="wishBtn" onclick="sendWish(event)">
+      <span>🎊</span><span>Send My Wishes!</span><span>🎊</span>
+    </button>
+  </div>
+
+  <!-- FOOTER -->
+  <div class="foot reveal">
+    <div class="foot-quote">With All My Heart</div>
+    <p class="foot-text">
+      Miss Zainab — you are not just the best teacher I have ever had.<br>
+      You are a friend I will never forget. Thank you for everything. 💖
+    </p>
+    <span class="foot-sign">Sheikh Haris Qurashi</span>
+    <div class="foot-name">Your Student &nbsp;•&nbsp; Always 🌸</div>
+  </div>
+
+</div>
+
+<script>
+/* STARS */
+const sl = document.getElementById('stars');
+for(let i=0;i<90;i++){
+  const s=document.createElement('div');s.className='star';
+  const sz=Math.random()*2.6+.4;
+  s.style.cssText=`width:${sz}px;height:${sz}px;left:${Math.random()*100}%;top:${Math.random()*100}%;--d:${2+Math.random()*4}s;--dl:${Math.random()*6}s;`;
+  sl.appendChild(s);
+}
+
+/* PARTICLES */
+const pc=document.getElementById('ptcls');
+const em=['🌸','💖','✨','🌺','💫','⭐','🦋','🌷','💕','🎀'];
+for(let i=0;i<20;i++){
+  const p=document.createElement('div');p.className='ptcl';
+  p.textContent=em[Math.floor(Math.random()*em.length)];
+  const dur=8+Math.random()*10;
+  p.style.cssText=`left:${Math.random()*100}%;font-size:${.8+Math.random()*.9}rem;animation-duration:${dur}s;animation-delay:${Math.random()*10}s;`;
+  pc.appendChild(p);
+}
+
+/* SCROLL REVEAL */
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vis');obs.unobserve(e.target);}});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+
+/* CONFETTI */
+const cols=['#ff6b9d','#ffd700','#ff8c69','#e91e8c','#ffb3cc','#c9f0ff','#a8ffcc','#c084fc'];
+function burst(cx,cy){
+  for(let i=0;i<75;i++){
+    const c=document.createElement('div');c.className='conf';
+    const w=5+Math.random()*9,h=8+Math.random()*11;
+    const ang=Math.random()*360,dist=90+Math.random()*240;
+    const tx=Math.cos(ang*Math.PI/180)*dist;
+    const ty=Math.sin(ang*Math.PI/180)*dist-70;
+    c.style.cssText=`left:${cx}px;top:${cy}px;width:${w}px;height:${h}px;background:${cols[Math.floor(Math.random()*cols.length)]};--tf:translate(${tx}px,${ty}px) rotate(${Math.random()*720}deg) scale(.15);animation-duration:${1.2+Math.random()*.9}s;`;
+    document.body.appendChild(c);
+    setTimeout(()=>c.remove(),2400);
+  }
+}
+
+function sendWish(e){
+  const r=e.currentTarget.getBoundingClientRect();
+  burst(r.left+r.width/2,r.top+r.height/2);
+  setTimeout(()=>burst(Math.random()*window.innerWidth,window.innerHeight*.3),350);
+  setTimeout(()=>burst(Math.random()*window.innerWidth,window.innerHeight*.6),650);
+
+  const t=document.getElementById('toast');
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'),3200);
+
+  const btn=document.getElementById('wishBtn');
+  btn.innerHTML='<span>💖</span><span>Wishes Sent, Miss Zainab!</span><span>💖</span>';
+  setTimeout(()=>{btn.innerHTML='<span>🎊</span><span>Send Again!</span><span>🎊</span>';},3500);
+}
+</script>
+</body>
+</html>
